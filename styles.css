@@ -1,8 +1,44 @@
+/* Menú hamburguesa solo para pantallas chicas */
+@media screen and (max-width: 400px) {
+    .head-right {
+        display: none !important;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100vw;
+        background: rgba(6, 10, 39, 0.98);
+        z-index: 2000;
+        padding: 20px 0;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    }
+    .head-right.open {
+        display: flex !important;
+    }
+    .menu-toggle {
+        display: block !important;
+        background: none;
+        border: none;
+        color: #ADFF2F;
+        font-size: 32px;
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        z-index: 2100;
+        cursor: pointer;
+    }
+}
+@media screen and (min-width: 401px) {
+    .menu-toggle {
+        display: none !important;
+    }
+}
 body{
     margin: 0;
     padding: 0;
     background-color: #060A27; 
     scroll-behavior: smooth;
+    /* ...existing code... */
 }
 
 .container{
@@ -12,6 +48,7 @@ body{
     flex-direction: column; 
     align-items: center;
     position: relative;
+    /* ...existing code... */
 }
 
 /* NAVBAR */ 
@@ -674,6 +711,238 @@ header{
   }
 }
 
+/* Responsive para pantallas muy pequeñas (ejemplo Samsung S22, 370x800px) */
+@media screen and (max-width: 400px) {
+    header {
+        padding: 6px 8px;
+        width: 98%;
+        min-width: unset;
+        max-width: unset;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .head-right a {
+        font-size: 12px;
+        padding: 4px 0;
+    }
+    .hero-info h1,
+    .gaming-text,
+    .xtnd-title,
+    .about-section h1,
+    .services-section h1 {
+        font-size: 32px !important;
+        max-width: 95vw;
+        word-break: break-word;
+    }
+    .service-item {
+        font-size: 24px !important;
+        margin: 10px 0;
+    }
+    .scroll-text span {
+        font-size: 22px;
+        margin: 0 8px;
+    }
+    .image-box {
+        width: 90vw;
+        height: 180px;
+        border-radius: 20px;
+    }
+    .card h1 {
+        font-size: 24px;
+        max-width: 90vw;
+    }
+    .card p {
+        font-size: 12px;
+        max-width: 90vw;
+    }
+    .card {
+        height: 180px;
+        border-radius: 12px;
+    }
+    .contact-section h1 {
+        font-size: 28px;
+        max-width: 90vw;
+    }
+    .footer {
+        flex-direction: column;
+        font-size: 12px;
+        padding: 10px;
+        gap: 8px;
+    }
+    .footer ul {
+        gap: 8px;
+        margin-left: 0;
+    }
+    .stones-img {
+        width: 200px;
+        margin-top: 20%;
+    }
+    .cv-photo img {
+        width: 80px;
+        height: 80px;
+    }
+    .cv-info h2 {
+        font-size: 16px;
+    }
+    .cv-desc {
+        font-size: 10px !important;
+        width: 95vw;
+    }
+    body {
+        overflow-x: hidden;
+        max-width: 100vw;
+    }
+    .container,
+    .about-section,
+    .info-section,
+    .contact-section {
+        flex-direction: column !important;
+        align-items: center !important;
+        width: 100vw !important;
+        max-width: 100vw !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+    }
+    .info-cards {
+        display: grid;
+        grid-template-columns: 1fr !important;
+        gap: 16px;
+        width: 100vw !important;
+        max-width: 100vw !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+    }
+    .card {
+        width: 95vw !important;
+        min-width: 0 !important;
+        max-width: 100vw !important;
+        box-sizing: border-box;
+    }
+    header,
+    .footer {
+        min-width: 0 !important;
+        max-width: 100vw !important;
+        width: 100vw !important;
+        box-sizing: border-box;
+    }
+    /* Ajuste textos largos y cards */
+    .hero-info h1,
+    .xtnd-title,
+    .about-section h1,
+    .services-section h1,
+    .gaming-text,
+    .card h1,
+    .card p,
+    .cv-info h2,
+    .cv-desc,
+    .scroll-text span,
+    .service-item,
+    .contact-section h1 {
+        word-break: break-word !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+        padding-left: 8px;
+        padding-right: 8px;
+        box-sizing: border-box;
+    }
+    .scroll-text {
+        overflow-x: auto !important;
+        width: 110vw !important;
+        max-width: 110vw !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .scroll-text span {
+        font-size: 28px !important;
+        margin: 0 12px !important;
+    }
+    /* Card Fiamma Montenegro Cattozzo */
+    .cv-showcase {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 12px !important;
+        max-width: 95vw !important;
+        padding: 10px !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+    }
+    .cv-photo img {
+        width: 70px !important;
+        height: 70px !important;
+        border-width: 2px !important;
+    }
+    .cv-info h2 {
+        font-size: 15px !important;
+        margin-bottom: 4px !important;
+    }
+    .cv-info p, .cv-desc {
+        font-size: 10px !important;
+        width: 90vw !important;
+        margin: 2px 0 !important;
+        text-align: left !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+    .cv-actions {
+        flex-direction: row !important;
+        gap: 8px !important;
+        margin-top: 8px !important;
+        justify-content: flex-start !important;
+    }
+    .cv-btn {
+        padding: 8px 16px !important;
+        font-size: 12px !important;
+        border-radius: 20px !important;
+    }
+    .cv-linkedin {
+        width: 28px !important;
+        height: 28px !important;
+        font-size: 16px !important;
+    }
+    .info-cards,
+    .card {
+        width: 95vw !important;
+        max-width: 100vw !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+        flex-direction: column !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    .card h1, .card p {
+        text-align: left !important;
+    }
+    .card {
+        margin-bottom: 16px;
+    }
+    .about-section p,
+    .contact-section p,
+    .cv-info p {
+        font-size: 11px !important;
+        word-break: break-word !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+        padding-left: 8px;
+        padding-right: 8px;
+        box-sizing: border-box;
+    }
+    .values-section, .valores-section {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+        padding-left: 8px;
+        padding-right: 8px;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+}
 .stones-img{
     position: absolute;
     margin-top: 22%;
